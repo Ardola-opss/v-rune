@@ -1,0 +1,28 @@
+.titulli {
+    text-align: center;
+    margin-top: 45px;
+    margin-bottom: 50px;
+}
+
+.titulli h2 {
+    font-size: 32px;
+    letter-spacing: 8px;
+    color: palevioletred;
+}
+
+.titulli p {
+    font-size: 18px;
+    font-style: italic;
+}
+
+.koleksioni{
+    height: 100%;
+    width: 100%;
+    background-color: palevioletred;
+}
+.fotot img{
+    width: 470px;
+    height: 450px;
+    margin-left: 55%;
+    border-radius: 5px;
+}
