@@ -1,28 +1,76 @@
-.titulli {
-    text-align: center;
-    margin-top: 45px;
-    margin-bottom: 50px;
+.body{
+    background-color: rgb(255, 192, 218)
+}
+.titulli-kryesor {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 60px;
 }
 
-.titulli h2 {
-    font-size: 32px;
-    letter-spacing: 8px;
-    color: palevioletred;
+.titulli-kryesor h1 {
+  font-weight: normal;
+  font-size: 28px;
+  letter-spacing: 6px;
+  margin-bottom: 10px;
 }
 
-.titulli p {
-    font-size: 18px;
-    font-style: italic;
+.titulli-kryesor p {
+  color: #555555;
+  font-size: 15px;
+  margin: 0;
 }
 
-.koleksioni{
-    height: 100%;
-    width: 100%;
-    background-color: palevioletred;
+.seksioni {
+  width: 900px;
+  margin: 0 auto 70px auto;
+  overflow: hidden;
 }
-.fotot img{
-    width: 470px;
-    height: 450px;
-    margin-left: 55%;
-    border-radius: 5px;
+
+.teksti-kutia {
+  width: 320px;
+  float: left;
+  padding-top: 70px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.vije {
+  width: 35px;
+  height: 1px;
+  background-color: #c47a6c;
+  margin-bottom: 18px;
+}
+
+.teksti-kutia h2 {
+  font-weight: normal;
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.pershkrim {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.linku {
+  text-decoration: none;
+  color: #c47a6c;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.foto-kutia {
+  width: 520px;
+  float: left;
+}
+
+.foto-kutia img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px;
 }
