@@ -233,7 +233,7 @@ a {
 }
 
 .container {
-    max-width: 1200px;
+    max-width: 1320px;
     margin: 0 auto;
 }
 
@@ -248,7 +248,7 @@ a {
 .products-rreshti {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
+    gap: 36px;
 }
 
 .product-card {
@@ -266,11 +266,11 @@ a {
 
 .imazhi-box {
     width: 100%;
-    height: 350px;
+    height: 390px;
     border-radius: 6px;
     overflow: hidden;
     background-color: #f8e5ea;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
 }
 
 .imazhi-box img {
@@ -400,7 +400,7 @@ a {
     display: grid;
     grid-template-columns: 1fr 1fr;
     width: 100%;
-    height: 540px;
+    height: 690px;
 }
 
 .kits-grid {
@@ -446,7 +446,7 @@ a {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding:16px;
+    padding:32px;
 }
 
 .kits-pink {
@@ -485,7 +485,7 @@ a {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 32px 40px;
+    padding: 52px 56px;
 }
 
 .kits-title {
@@ -504,12 +504,12 @@ a {
 }
 
 .kits-card p {
-    max-width: 420px;
+    max-width: 480px;
     font-size: 14px;
     font-weight: 300;
-    line-height: 1.6;
+    line-height: 1.7;
     color: rgba(255, 255, 255, 0.88);
-    margin-bottom: 24px;
+    margin-bottom: 30px;
 }
 
 .kits-button {
