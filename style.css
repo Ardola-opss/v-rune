@@ -1095,7 +1095,7 @@ h1 {
 
 .seksioni {
   width: 900px;
-  margin: 0 auto 70px auto;
+  margin: 0 auto 80px auto;
   overflow: hidden;
 }
 
@@ -1145,7 +1145,7 @@ h1 {
   height: 310px;
   object-fit: cover;
   display: block;
-  border-radius: 5px;
+  border-radius: 10px;
 }
 
 /*--Produkti-*/
@@ -1705,4 +1705,26 @@ h1 {
 
 .bottom-link a:hover {
   color: #b56c7c;
+}
+
+/**-----Kits--**/
+.christmas-section {
+  background-color: rgba(139, 0, 0, 0.822);
+  padding: 60px 20px;
+}
+
+.christmas-renditja {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.christmas-imazhi-box {
+  height: 450px;
+}
+
+.christmas-card .titulli-qmimi h3 {
+  font-size: 24px;
 }

@@ -1,3 +1,74 @@
+/*-----------Home Slide-show--------------- */
+document.addEventListener("DOMContentLoaded", function () {
+  const heroFotot = [
+    "Images/Vérune Pink Sugar Lip Collection.png",
+    "Images/ModelStart.jpg",
+    "Images/Kits/ChoklateKitStart.jpg",
+    "Images/FavLipDuoStart.jpg"
+  ];
+
+  const heroTitujt = [
+    "Defined by You.",
+    "Effortless Eyes.",
+    "Radiant Face.",
+    "Curated Kits."
+  ];
+
+  let indexFoto = 0;
+  const heroImg = document.getElementById("hero-slide");
+  const heroTitle = document.querySelector(".header-title");
+  const nextBtn = document.getElementById("next-slide-btn");
+
+  function ndrroHeroSlide() {
+    indexFoto++;
+
+    if (indexFoto >= heroFotot.length) {
+      indexFoto = 0;
+    }
+
+    heroImg.setAttribute("src", heroFotot[indexFoto]);
+    if (heroTitle) {
+      heroTitle.textContent = heroTitujt[indexFoto];
+    }
+    setTimeout(ndrroHeroSlide, 3000);
+  }
+  setTimeout(ndrroHeroSlide, 3000);
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", function () {
+      indexFoto++;
+      if (indexFoto >= heroFotot.length) {
+        indexFoto = 0;
+      }
+      heroImg.src = heroFotot[indexFoto];
+      if (heroTitle) {
+        heroTitle.textContent = heroTitujt[indexFoto];
+      }
+    });
+  }
+});
+/*----------------------Collection------------------------ */
+document.addEventListener("DOMContentLoaded", function () {
+  const fototKoleksionit = document.querySelectorAll(".foto-kutia img");
+
+  for (let i = 0; i < fototKoleksionit.length; i++) {
+    fototKoleksionit[i].style.transition = "transform 0.35s ease";
+
+    fototKoleksionit[i].addEventListener("mouseover", function () {
+      fototKoleksionit[i].style.transform = "scale(0.92)";
+    });
+
+    fototKoleksionit[i].addEventListener("mouseout", function () {
+      fototKoleksionit[i].style.transform = "scale(1)";
+    });
+  }
+});
+
+
+
+/*------------------------------Produktet------------------------ */
+
+
 let produktet = [
 
     {
