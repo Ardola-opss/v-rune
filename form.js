@@ -1,4 +1,3 @@
-
 //Log In form
 const loginForm = document.getElementById("login-form");
 

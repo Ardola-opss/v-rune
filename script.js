@@ -72,6 +72,166 @@ let produktet = [
         fotografia: "Images/Lips/Lipstick/PeachyNude.jpg"
     },
 
+    {
+        id: 40,
+        emri: "Brown Gel",
+        cmimi: "$18",
+        pershkrimi: "Rich Brown · Tinted Hold",
+        fotografia: "Images/Eyes/Brows/borwnGel.jpg"
+    },
+
+    {
+        id: 41,
+        emri: "Klassik Gel",
+        cmimi: "$18",
+        pershkrimi: "Clear Flexible · Natural Lift",
+        fotografia: "Images/Eyes/Brows/KlassikGel.jpg"
+    },
+
+    {
+        id: 42,
+        emri: "Ash Blonde",
+        cmimi: "$18",
+        pershkrimi: "Cool Ash Blonde · Precision Brow",
+        fotografia: "Images/Eyes/Brows/Ash Blonde.jpg"
+    },
+
+    {
+        id: 43,
+        emri: "Deep Espresso",
+        cmimi: "$18",
+        pershkrimi: "Deep Espresso · Defined Brow",
+        fotografia: "Images/Eyes/Brows/Deep Espresso.jpg"
+    },
+
+    {
+        id: 44,
+        emri: "Mushroom Brown",
+        cmimi: "$18",
+        pershkrimi: "Soft Taupe Brown · Matte Finish",
+        fotografia: "Images/Eyes/Brows/Mushroom Brown.jpg"
+    },
+
+    {
+        id: 45,
+        emri: "Smoked Charcoal",
+        cmimi: "$18",
+        pershkrimi: "Soft Charcoal · Long-Wear",
+        fotografia: "Images/Eyes/Brows/Smoked Charcoal.jpg"
+    },
+
+    {
+        id: 46,
+        emri: "Warm Chestnut",
+        cmimi: "$18",
+        pershkrimi: "Warm Chestnut · Creamy Matte",
+        fotografia: "Images/Eyes/Brows/WarmChestnut.jpg"
+    },
+
+    {
+        id: 47,
+        emri: "Shadow Curl Mascara",
+        cmimi: "$22",
+        pershkrimi: "Deep Black · Curl & Define",
+        fotografia: "Images/Eyes/Mascara/Shadow Curl Mascara.jpg"
+    },
+
+    {
+        id: 48,
+        emri: "Velvet Lift Mascara",
+        cmimi: "$22",
+        pershkrimi: "Rich Black · Lift & Volume",
+        fotografia: "Images/Eyes/Mascara/Velvet Lift Mascara.jpg"
+    },
+
+    {
+        id: 49,
+        emri: "Dollface Lashes",
+        cmimi: "$16",
+        pershkrimi: "Wispy Flare · Lightweight Band",
+        fotografia: "Images/Eyes/Dollface Lashes.jpg"
+    },
+
+    {
+        id: 50,
+        emri: "Flawless Eye Liner",
+        cmimi: "$20",
+        pershkrimi: "Jet Black · Fine Tip",
+        fotografia: "Images/Eyes/Eyeliner/Flawless Eye Liner.jpg"
+    },
+
+    {
+        id: 51,
+        emri: "Black Eye Pencil",
+        cmimi: "$16",
+        pershkrimi: "Obsidian Black · Creamy Glide",
+        fotografia: "Images/Eyes/Eyeshadow/Black Eye Pencil.jpg"
+    },
+
+    {
+        id: 52,
+        emri: "Blue Eye Pencil",
+        cmimi: "$16",
+        pershkrimi: "Midnight Navy · Smooth Pigment",
+        fotografia: "Images/Eyes/Eyeshadow/Blue Eye Pencil.jpg"
+    },
+
+    {
+        id: 53,
+        emri: "Brown Eye Pencil",
+        cmimi: "$16",
+        pershkrimi: "Espresso Brown · Soft Matte",
+        fotografia: "Images/Eyes/Eyeshadow/Brown Eye Pencil.jpg"
+    },
+
+    {
+        id: 54,
+        emri: "Green Eye Pencil",
+        cmimi: "$16",
+        pershkrimi: "Forest Green · Rich Color",
+        fotografia: "Images/Eyes/Eyeshadow/Green Eye Pencil.jpg"
+    },
+
+    {
+        id: 55,
+        emri: "White Eye Pencil",
+        cmimi: "$16",
+        pershkrimi: "Pure White · Waterline Brightener",
+        fotografia: "Images/Eyes/Eyeshadow/White Eye Pencil.jpg"
+    },
+
+    {
+        id: 56,
+        emri: "Shades Dark",
+        cmimi: "$34",
+        pershkrimi: "Deep Smokey Tones · Matte & Shimmer",
+        fotografia: "Images/Eyes/Eyeshadow/ShadesDark.jpg"
+    },
+
+    {
+        id: 57,
+        emri: "Shades Nude",
+        cmimi: "$34",
+        pershkrimi: "Warm Nude Neutrals · Blendable",
+        fotografia: "Images/Eyes/Eyeshadow/ShadesNude.png"
+    },
+
+    {
+        id: 58,
+        emri: "Shades Pink",
+        cmimi: "$34",
+        pershkrimi: "Soft Rose & Berry · Satin & Shimmer",
+        fotografia: "Images/Eyes/Eyeshadow/ShadesPink.jpg"
+    },
+
+    {
+        id: 59,
+        emri: "Shades Silver",
+        cmimi: "$34",
+        pershkrimi: "Cool Silver & Slate · Metallic Glow",
+        fotografia: "Images/Eyes/Eyeshadow/ShadesSilver.jpg"
+    },
+
 
 
 ];
