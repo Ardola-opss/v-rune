@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Vérune Beauty</title>
+    <link rel="icon" href="./Images/makeup.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="brand-logo">VÉRUNE</a>
+
+            <nav class="nav-link">
+                <a href="best-sellers.html">BEST SELLERS</a>
+                <a href="kits.html">KITS</a>
+                <div class="nav-item">
+                    <a href="eyes.html">EYES</a>
+                    <div class="nav-menu">
+                        <a href="brows.html">Brows</a>
+                        <a href="mascara.html">Mascara</a>
+                        <a href="lashes.html">Lashes</a>
+                        <a href="eyeliner.html">Eye Liner</a>
+                        <a href="eyepencil.html">Eye Pencil</a>
+                        <a href="eyepalette.html">Eye Palette</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="lipsCollection.html">LIPS</a>
+                    <div class="nav-menu">
+                        <a href="Lipgloss.html">Lip Gloss</a>
+                        <a href="Lipliner.html">Lip Liner</a>
+                        <a href="Lipstick.html">Lip Stick</a>
+                        <a href="Lipbalm.html">Lip Balm</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="face.html">FACE</a>
+                    <div class="nav-menu">
+                        <a href="">Foundation</a>
+                        <a href="">Concealer</a>
+                        <a href="">Powder</a>
+                        <a href="">Bronzer</a>
+                        <a href="">Blush</a>
+                        <a href="">Highlighter</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="nav-icon">
+                <a href="search.html" class="search-img">
+                    <img src="./Images/searchIcon.png" alt="Search">
+                </a>
+                <a href="log-in.html" class="login-img">
+                    <img src="./Images/userIcon.png" alt="Log-in">
+                </a>
+                <a href="cart.html" class="cart-img">
+                    <img src="./Images/bagIcon.png" alt="cart">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="back-container">
+        <a href="home.html" class="back-link">& BACK TO HOME</a>
+    </div>
+
+    <section class="account-section">
+        <div class="account-box">
+            <p class="small-title">VÉRUNE MEMBER</p>
+            <h1 id="account-heading" class="main-title">Create Account</h1>
+            <p id="account-desc" class="sub-text">Join Vérune Beauty to save your favorites, track orders, and check out
+                faster.</p>
+
+            <div class="tabs">
+                <a href="log-in.html" class="tab">LOG IN</a>
+                <a href="sign-in.html" class="tab active">SIGN IN</a>
+            </div>
+
+            <form id="signin-form" class="form-box active" novalidate>
+                <div class="field">
+                    <label for="signin-name">FULL NAME</label>
+                    <input type="text" id="signin-name" placeholder="Your full name">
+                </div>
+
+                <div class="field">
+                    <label for="signin-email">EMAIL ADDRESS</label>
+                    <input type="email" id="signin-email" placeholder="you@example.com">
+                </div>
+
+                <div class="field">
+                    <label for="signin-password">PASSWORD</label>
+                    <div class="pass-kutia">
+                        <input type="password" id="signin-password" placeholder="Create a password (min. 6 characters)">
+                        <button type="button" class="toggle-pass" data-target="signin-password">Show</button>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="signin-confirm">CONFIRM PASSWORD</label>
+                    <div class="pass-kutia">
+                        <input type="password" id="signin-confirm" placeholder="Repeat your password">
+                        <button type="button" class="toggle-pass" data-target="signin-confirm">Show</button>
+                    </div>
+                </div>
+
+                <div class="options-row">
+                    <label class="mbaj-mend">
+                        <input type="checkbox" id="agree-terms">
+                        <span>I agree to the Terms & Privacy Policy</span>
+                    </label>
+                </div>
+
+                <p id="signin-message" class="mesazhi"></p>
+                <button type="submit" class="submit-btn">CREATE ACCOUNT</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <h2>VÉRUNE</h2>
+                    <p class="footer-slogan">BEAUTY · ELEGANCE · CONFIDENCE</p>
+                    <p class="footer-description">
+                        Discover a world of effortless beauty.
+                        Luxurious textures and everyday essentials
+                        designed to make you feel your best.
+                    </p>
+                    <div class="social-links">
+                        <a href="Instagram.html">
+                            <img src="Images/instagram (2).jpg" alt="Instagram">
+                        </a>
+                        <a href="TikTok.html">
+                            <img src="Images/tik-tok.jpg" alt="TikTok">
+                        </a>
+                        <a href="Facebook.html">
+                            <img src="Images/facebook.jpg" alt="Facebook">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="customer-care">
+                    <h3>CUSTOMER CARE</h3>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="#">Shipping & Returns</a>
+                    <a href="#">Track Your Order</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Store Locator</a>
+                </div>
+            </div>
+
+            <div class="footer-right">
+                <div class="footer-shop">
+                    <h3>SHOP</h3>
+                    <a href="best-sellers.html">Best Sellers</a>
+                    <a href="kits.html">Kits & Sets</a>
+                    <a href="eyes.html">Eyes</a>
+                    <a href="Lipgloss.html">Lips</a>
+                    <a href="face.html">Face</a>
+                </div>
+
+                <div class="newsletter">
+                    <h3>JOIN THE CLUB</h3>
+                    <p>
+                        Subscribe to receive updates, access to
+                        exclusive deals, and 10% off your first order.
+                    </p>
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="button">SUBSCRIBE</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VÉRUNE Beauty. All rights reserved.</p>
+            <div class="footer-policies">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="form.js"></script>
+</body>
+
+</html>
