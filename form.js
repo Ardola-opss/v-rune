@@ -69,3 +69,86 @@ if (loginForm) {
     loginMessage.textContent = "";
   });
 }
+
+//Show / Hide password
+const toggleButtons = document.querySelectorAll(".toggle-pass");
+
+toggleButtons.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const inputId = btn.getAttribute("data-target");
+    const passInput = document.getElementById(inputId);
+
+    if (!passInput) return;
+
+    if (passInput.type === "password") {
+      passInput.type = "text";
+      btn.textContent = "Hide";
+    } else {
+      passInput.type = "password";
+      btn.textContent = "Show";
+    }
+  });
+});
+
+// Sign In form
+const signinForm = document.getElementById("signin-form");
+
+if (signinForm) {
+  const signinName = document.getElementById("signin-name");
+  const signinEmail = document.getElementById("signin-email");
+  const signinPassword = document.getElementById("signin-password");
+  const signinConfirm = document.getElementById("signin-confirm");
+  const signinMessage = document.getElementById("signin-message");
+
+  signinForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const nameValue = signinName.value.trim();
+    const emailValue = signinEmail.value.trim();
+    const passwordValue = signinPassword.value.trim();
+    const confirmValue = signinConfirm.value.trim();
+
+    if (nameValue === "" || emailValue === "" || passwordValue === "" || confirmValue === "") {
+      signinMessage.textContent = "Please fill in all fields.";
+      return;
+    }
+
+    if (!emailValue.includes("@") || !emailValue.includes(".")) {
+      signinMessage.textContent = "Please enter a valid email address.";
+      return;
+    }
+
+    if (passwordValue.length < 6) {
+      signinMessage.textContent = "Password must be at least 6 characters.";
+      return;
+    }
+
+    if (passwordValue !== confirmValue) {
+      signinMessage.textContent = "Passwords do not match.";
+      return;
+    }
+
+    //ruan te dhenat
+    const userAccount = {
+      name: nameValue,
+      email: emailValue,
+      password: passwordValue
+    };
+    localStorage.setItem("veruneAccount", JSON.stringify(userAccount));
+
+    signinMessage.textContent = "Account created! Redirecting to Log In...";
+    signinForm.reset();
+
+    setTimeout(function () {
+      window.location.href = "log-in.html";
+    }, 1000);
+  });
+
+  [signinName, signinEmail, signinPassword, signinConfirm].forEach(function (input) {
+    if (input) {
+      input.addEventListener("input", function () {
+        signinMessage.textContent = "";
+      });
+    }
+  });
+}

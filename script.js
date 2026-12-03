@@ -62,7 +62,7 @@ let produktet = [
         cmimi: "$20",
         pershkrimi: "Rich Crimson Red · High Shine",
         fotografia: "Images/Lips/Lipgloss/VelvetRibbonLipgloss.png.jpg"
-    }
+    },
      
       {
         id: 9,
@@ -70,7 +70,7 @@ let produktet = [
         cmimi: "$35",
         pershkrimi: "Warm Peach Nude · Smooth Matte",
         fotografia: "Images/Lips/Lipstick/PeachyNude.jpg"
-    }
+    },
 
 
 
@@ -108,3 +108,4 @@ if (document.getElementById("product-name") != null) {
     }
 
 }
+
