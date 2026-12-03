@@ -1340,3 +1340,13 @@ h1 {
   background-color: #222222;
   color: #ffffff;
 }
+
+/*--js--*/
+.titulli-qmimi h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.titulli-qmimi h3 a:hover {
+    text-decoration: underline;
+}
