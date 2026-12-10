@@ -78,7 +78,6 @@ let produktet = [
         pershkrimi: "Rosy Medium Pink · Gold Shimmer",
         fotografia: "Images/Lips/Lipgloss/DollhouseGloss.png.jpg",
     },
-
     {
         id: 2,
         emri: "Cotton Candy",
@@ -86,7 +85,6 @@ let produktet = [
         pershkrimi: "Pastel Bubblegum Pink · High Shine",
         fotografia: "Images/Lips/Lipgloss/CottonCandyLipgloss.png.jpg",
     },
-
     {
         id: 3,
         emri: "Harsh Pink",
@@ -94,7 +92,6 @@ let produktet = [
         pershkrimi: "Muted Mauve Pink · Soft Sheen",
         fotografia: "Images/Lips/Lipgloss/HarshPink.png.jpg"
     },
-
     {
         id: 4,
         emri: "Clear Lipgloss",
@@ -102,7 +99,6 @@ let produktet = [
         pershkrimi: "Crystal Clear · Glass Shine",
         fotografia: "Images/Lips/Lipgloss/ClearLipgloss.png.jpg"
     },
-
     {
         id: 5,
         emri: "Berry Crush",
@@ -110,7 +106,6 @@ let produktet = [
         pershkrimi: "Deep Berry · Fine Shimmer",
         fotografia: "Images/Lips/Lipgloss/BerryCrushLipgloss.png.jpg"
     },
-
     {
         id: 6,
         emri: "Peach Frizz",
@@ -118,7 +113,6 @@ let produktet = [
         pershkrimi: "Warm Coral Peach · Subtle Shimmer",
         fotografia: "Images/Lips/Lipgloss/PeachFrizz.png.jpg"
     },
-
     {
         id: 7,
         emri: "Soft Pink",
@@ -126,7 +120,6 @@ let produktet = [
         pershkrimi: "Sheer Delicate Pink · Pearl Glow",
         fotografia: "Images/Lips/Lipgloss/SoftPinkLipgloss.png.jpg"
     },
-
     {
         id: 8,
         emri: "Velvet Ribbon",
@@ -134,7 +127,6 @@ let produktet = [
         pershkrimi: "Rich Crimson Red · High Shine",
         fotografia: "Images/Lips/Lipgloss/VelvetRibbonLipgloss.png.jpg"
     },
-
     {
         id: 9,
         emri: "Peachy Nude",
@@ -142,7 +134,6 @@ let produktet = [
         pershkrimi: "Warm Peach Nude · Smooth Matte",
         fotografia: "Images/Lips/Lipstick/PeachyNude.jpg"
     },
-
     {
         id: 40,
         emri: "Brown Gel",
@@ -150,7 +141,6 @@ let produktet = [
         pershkrimi: "Rich Brown · Tinted Hold",
         fotografia: "Images/Eyes/Brows/borwnGel.jpg"
     },
-
     {
         id: 41,
         emri: "Klassik Gel",
@@ -158,7 +148,6 @@ let produktet = [
         pershkrimi: "Clear Flexible · Natural Lift",
         fotografia: "Images/Eyes/Brows/KlassikGel.jpg"
     },
-
     {
         id: 42,
         emri: "Ash Blonde",
@@ -166,7 +155,6 @@ let produktet = [
         pershkrimi: "Cool Ash Blonde · Precision Brow",
         fotografia: "Images/Eyes/Brows/Ash Blonde.jpg"
     },
-
     {
         id: 43,
         emri: "Deep Espresso",
@@ -174,7 +162,6 @@ let produktet = [
         pershkrimi: "Deep Espresso · Defined Brow",
         fotografia: "Images/Eyes/Brows/Deep Espresso.jpg"
     },
-
     {
         id: 44,
         emri: "Mushroom Brown",
@@ -182,7 +169,6 @@ let produktet = [
         pershkrimi: "Soft Taupe Brown · Matte Finish",
         fotografia: "Images/Eyes/Brows/Mushroom Brown.jpg"
     },
-
     {
         id: 45,
         emri: "Smoked Charcoal",
@@ -190,7 +176,6 @@ let produktet = [
         pershkrimi: "Soft Charcoal · Long-Wear",
         fotografia: "Images/Eyes/Brows/Smoked Charcoal.jpg"
     },
-
     {
         id: 46,
         emri: "Warm Chestnut",
@@ -198,7 +183,6 @@ let produktet = [
         pershkrimi: "Warm Chestnut · Creamy Matte",
         fotografia: "Images/Eyes/Brows/WarmChestnut.jpg"
     },
-
     {
         id: 47,
         emri: "Shadow Curl Mascara",
@@ -206,7 +190,6 @@ let produktet = [
         pershkrimi: "Deep Black · Curl & Define",
         fotografia: "Images/Eyes/Mascara/Shadow Curl Mascara.jpg"
     },
-
     {
         id: 48,
         emri: "Velvet Lift Mascara",
@@ -214,7 +197,6 @@ let produktet = [
         pershkrimi: "Rich Black · Lift & Volume",
         fotografia: "Images/Eyes/Mascara/Velvet Lift Mascara.jpg"
     },
-
     {
         id: 49,
         emri: "Dollface Lashes",
@@ -222,7 +204,6 @@ let produktet = [
         pershkrimi: "Wispy Flare · Lightweight Band",
         fotografia: "Images/Eyes/Dollface Lashes.jpg"
     },
-
     {
         id: 50,
         emri: "Flawless Eye Liner",
@@ -230,7 +211,6 @@ let produktet = [
         pershkrimi: "Jet Black · Fine Tip",
         fotografia: "Images/Eyes/Eyeliner/Flawless Eye Liner.jpg"
     },
-
     {
         id: 51,
         emri: "Black Eye Pencil",
@@ -238,7 +218,6 @@ let produktet = [
         pershkrimi: "Obsidian Black · Creamy Glide",
         fotografia: "Images/Eyes/Eyeshadow/Black Eye Pencil.jpg"
     },
-
     {
         id: 52,
         emri: "Blue Eye Pencil",
@@ -246,7 +225,6 @@ let produktet = [
         pershkrimi: "Midnight Navy · Smooth Pigment",
         fotografia: "Images/Eyes/Eyeshadow/Blue Eye Pencil.jpg"
     },
-
     {
         id: 53,
         emri: "Brown Eye Pencil",
@@ -254,7 +232,6 @@ let produktet = [
         pershkrimi: "Espresso Brown · Soft Matte",
         fotografia: "Images/Eyes/Eyeshadow/Brown Eye Pencil.jpg"
     },
-
     {
         id: 54,
         emri: "Green Eye Pencil",
@@ -262,7 +239,6 @@ let produktet = [
         pershkrimi: "Forest Green · Rich Color",
         fotografia: "Images/Eyes/Eyeshadow/Green Eye Pencil.jpg"
     },
-
     {
         id: 55,
         emri: "White Eye Pencil",
@@ -270,7 +246,6 @@ let produktet = [
         pershkrimi: "Pure White · Waterline Brightener",
         fotografia: "Images/Eyes/Eyeshadow/White Eye Pencil.jpg"
     },
-
     {
         id: 56,
         emri: "Shades Dark",
@@ -278,7 +253,6 @@ let produktet = [
         pershkrimi: "Deep Smokey Tones · Matte & Shimmer",
         fotografia: "Images/Eyes/Eyeshadow/ShadesDark.jpg"
     },
-
     {
         id: 57,
         emri: "Shades Nude",
@@ -286,7 +260,6 @@ let produktet = [
         pershkrimi: "Warm Nude Neutrals · Blendable",
         fotografia: "Images/Eyes/Eyeshadow/ShadesNude.png"
     },
-
     {
         id: 58,
         emri: "Shades Pink",
@@ -294,7 +267,6 @@ let produktet = [
         pershkrimi: "Soft Rose & Berry · Satin & Shimmer",
         fotografia: "Images/Eyes/Eyeshadow/ShadesPink.jpg"
     },
-
     {
         id: 59,
         emri: "Shades Silver",
@@ -311,7 +283,6 @@ let produktet = [
         pershkrimi: "Rosy Medium Pink · Gold Shimmer",
         fotografia: "Images/Lips/Lipgloss/DollhouseGloss.png.jpg"
     },
-
     {
         id: 2,
         emri: "Cotton Candy",
@@ -340,7 +311,6 @@ let produktet = [
         pershkrimi: "Deep Berry · Fine Shimmer",
         fotografia: "Images/Lips/Lipgloss/BerryCrushLipgloss.png.jpg"
     },
-
     {
         id: 6,
         emri: "Peach Frizz",
@@ -348,7 +318,6 @@ let produktet = [
         pershkrimi: "Warm Coral Peach · Subtle Shimmer",
         fotografia: "Images/Lips/Lipgloss/PeachFrizz.png.jpg"
     },
-
     {
         id: 7,
         emri: "Soft Pink",
@@ -356,7 +325,6 @@ let produktet = [
         pershkrimi: "Sheer Delicate Pink · Pearl Glow",
         fotografia: "Images/Lips/Lipgloss/SoftPinkLipgloss.png.jpg"
     },
-
     {
         id: 8,
         emri: "Velvet Ribbon",
@@ -372,6 +340,313 @@ let produktet = [
         fotografia: "Images/Lips/Lipstick/PeachyNude.jpg"
     },
 
+    //  Blush 
+    {
+        id: 60,
+        emri: "Baby Pink",
+        cmimi: "$24",
+        pershkrimi: "Soft Pastel Pink · Smooth Flush",
+        fotografia: "Images/Face/Blush/BabyPink.png.jpg"
+    },
+    {
+        id: 61,
+        emri: "Bright Fuchsia",
+        cmimi: "$24",
+        pershkrimi: "Vibrant Rose Pink · Buildable Glow",
+        fotografia: "Images/Face/Blush/BrightFuchsia.png.jpg"
+    },
+    {
+        id: 62,
+        emri: "Deep Berry",
+        cmimi: "$24",
+        pershkrimi: "Rich Berry Plum · Velvety Finish",
+        fotografia: "Images/Face/Blush/DeepBerry.png.jpg"
+    },
+    {
+        id: 63,
+        emri: "Glowy Confident Pink",
+        cmimi: "$24",
+        pershkrimi: "Luminous Pink · Dewy Radiance",
+        fotografia: "Images/Face/Blush/GlowyConfidentpink.png.jpg"
+    },
+    {
+        id: 64,
+        emri: "Glowy Rogue Paris",
+        cmimi: "$24",
+        pershkrimi: "Crimson Rose · Radiant Sheen",
+        fotografia: "Images/Face/Blush/GlowyRogueParis.png.jpg"
+    },
+    {
+        id: 65,
+        emri: "Glowy True Rose",
+        cmimi: "$24",
+        pershkrimi: "Classic Rose · Luminous Tint",
+        fotografia: "Images/Face/Blush/GlowyTrueRose.png.jpg"
+    },
+    {
+        id: 66,
+        emri: "Glowy Warm Peach",
+        cmimi: "$24",
+        pershkrimi: "Warm Peach · Golden Glow",
+        fotografia: "Images/Face/Blush/GlowywarmPeach.png.jpg"
+    },
+    {
+        id: 67,
+        emri: "Peachy Coral",
+        cmimi: "$24",
+        pershkrimi: "Fresh Coral Peach · Soft Matte",
+        fotografia: "Images/Face/Blush/PeachyCoral.png.jpg"
+    },
+    {
+        id: 68,
+        emri: "Pink Glitter",
+        cmimi: "$24",
+        pershkrimi: "Sparkling Pink · Shimmer Finish",
+        fotografia: "Images/Face/Blush/PinkGlitter.png.jpg"
+    },
+    {
+        id: 69,
+        emri: "Rosy Pink Glow",
+        cmimi: "$24",
+        pershkrimi: "Rosy Pink · Dewy Finish",
+        fotografia: "Images/Face/Blush/RosypinkGlow.png.jpg"
+    },
+    {
+        id: 70,
+        emri: "Terracotta Rose",
+        cmimi: "$24",
+        pershkrimi: "Warm Terracotta · Sunlit Flush",
+        fotografia: "Images/Face/Blush/TerracottaRose.png.jpg"
+    },
+    // --- Foundation ---
+    {
+        id: 71,
+        emri: "Golden Sand",
+        cmimi: "$32",
+        pershkrimi: "Warm Golden Undertone · Satin Finish",
+        fotografia: "Images/Face/Foundation/GoldenSand.jpg"
+    },
+    {
+        id: 72,
+        emri: "Porcelain Ivory",
+        cmimi: "$32",
+        pershkrimi: "Fair Neutral Ivory · Natural Matte",
+        fotografia: "Images/Face/Foundation/PorcelainIvory.jpg"
+    },
+    {
+        id: 73,
+        emri: "Soft Bisque",
+        cmimi: "$32",
+        pershkrimi: "Light Warm Bisque · Smooth Coverage",
+        fotografia: "Images/Face/Foundation/SoftBisque.jpg"
+    },
+    {
+        id: 74,
+        emri: "Toned Beige",
+        cmimi: "$32",
+        pershkrimi: "Medium Beige · Breathable Wear",
+        fotografia: "Images/Face/Foundation/TonedBeige.jpg"
+    },
+    {
+        id: 75,
+        emri: "Warm Alabaster",
+        cmimi: "$32",
+        pershkrimi: "Fair Warm Alabaster · Radiant Finish",
+        fotografia: "Images/Face/Foundation/WarmAlabaster.jpg"
+    },
+    {
+        id: 76,
+        emri: "Warm Caramel",
+        cmimi: "$32",
+        pershkrimi: "Rich Caramel · Velvety Glow",
+        fotografia: "Images/Face/Foundation/WarmCaramel.jpg"
+    },
+    // --- Concealer ---
+    {
+        id: 77,
+        emri: "Big Buff",
+        cmimi: "$26",
+        pershkrimi: "Warm Buff · Crease-Resistant Glow",
+        fotografia: "Images/Face/Conceler/BigBuff.jpg"
+    },
+    {
+        id: 78,
+        emri: "Honey",
+        cmimi: "$26",
+        pershkrimi: "Golden Honey · Buildable Coverage",
+        fotografia: "Images/Face/Conceler/Honey.jpg"
+    },
+    {
+        id: 79,
+        emri: "Light Beige",
+        cmimi: "$26",
+        pershkrimi: "Fair Neutral Beige · Brightening Finish",
+        fotografia: "Images/Face/Conceler/LightBeige.jpg"
+    },
+    {
+        id: 80,
+        emri: "Medium Sand",
+        cmimi: "$26",
+        pershkrimi: "Warm Medium Sand · Natural Blend",
+        fotografia: "Images/Face/Conceler/MediumSand.jpg"
+    },
+    {
+        id: 81,
+        emri: "Tan Caramel",
+        cmimi: "$26",
+        pershkrimi: "Deep Tan Caramel · Smooth Matte",
+        fotografia: "Images/Face/Conceler/TanCaramel.jpg"
+    },
+    {
+        id: 82,
+        emri: "Vanila Drop",
+        cmimi: "$26",
+        pershkrimi: "Soft Ivory Vanilla · Under-Eye Lift",
+        fotografia: "Images/Face/Conceler/VanilaDrop.jpg"
+    },
+    {
+        id: 83,
+        emri: "Vanilla",
+        cmimi: "$26",
+        pershkrimi: "Creamy Vanilla · Radiant Coverage",
+        fotografia: "Images/Face/Conceler/Vanilla.png"
+    },
+    // --- Powder ---
+    {
+        id: 84,
+        emri: "Banana Bread",
+        cmimi: "$28",
+        pershkrimi: "Warm Golden Banana · Brightening Blur",
+        fotografia: "Images/Face/Poweder/BananaBread.jpg"
+    },
+    {
+        id: 85,
+        emri: "Cherry Blossom Cake",
+        cmimi: "$28",
+        pershkrimi: "Soft Rosy Pink · Under-Eye Brightener",
+        fotografia: "Images/Face/Poweder/CherryBlossomCake.png"
+    },
+    {
+        id: 86,
+        emri: "Cinnamon Bun",
+        cmimi: "$28",
+        pershkrimi: "Rich Warm Cinnamon · Velvety Set",
+        fotografia: "Images/Face/Poweder/CinnamonBun.jpg"
+    },
+    {
+        id: 87,
+        emri: "Kunafa",
+        cmimi: "$28",
+        pershkrimi: "Warm Honey Amber · Soft-Focus Matte",
+        fotografia: "Images/Face/Poweder/Kunafa.jpg"
+    },
+    {
+        id: 88,
+        emri: "Sugar Cookie",
+        cmimi: "$28",
+        pershkrimi: "Translucent Soft Ivory · Airbrush Finish",
+        fotografia: "Images/Face/Poweder/SugarCookie.jpg"
+    },
+    {
+        id: 89,
+        emri: "White Nude",
+        cmimi: "$28",
+        pershkrimi: "Ultra-Fine Sheer · Flashback-Free Set",
+        fotografia: "Images/Face/Poweder/WhiteNude.jpg"
+    },
+// --- Bronzer ---
+    {
+        id: 90,
+        emri: "Chocklatte Matte",
+        cmimi: "$26",
+        pershkrimi: "Rich Chocolate · Velvety Matte Powder",
+        fotografia: "Images/Face/Bronzer/ChocklatteMatte.png.jpg"
+    },
+    {
+        id: 91,
+        emri: "Cool Ash Brown",
+        cmimi: "$26",
+        pershkrimi: "Cool Taupe Contour · Soft Matte Powder",
+        fotografia: "Images/Face/Bronzer/CoolAshBrow.png.jpg"
+    },
+    {
+        id: 92,
+        emri: "Rich Espresso",
+        cmimi: "$26",
+        pershkrimi: "Deep Espresso · Buildable Sculpt Powder",
+        fotografia: "Images/Face/Bronzer/RichEspresso.png.jpg"
+    },
+    {
+        id: 93,
+        emri: "Toasted Chestnut",
+        cmimi: "$26",
+        pershkrimi: "Warm Chestnut · Sunlit Satin Powder",
+        fotografia: "Images/Face/Bronzer/ToastedChestnut.png.jpg"
+    },
+    {
+        id: 94,
+        emri: "Warm Caramel",
+        cmimi: "$26",
+        pershkrimi: "Golden Caramel · Seamless Bronze Powder",
+        fotografia: "Images/Face/Bronzer/WarmCaramel.png.jpg"
+    },
+    {
+        id: 95,
+        emri: "Charcoal Cocoa",
+        cmimi: "$28",
+        pershkrimi: "Deep Cocoa · Creamy Blendable Formula",
+        fotografia: "Images/Face/Bronzer/CharcoalCocoa.png.jpg"
+    },
+    {
+        id: 96,
+        emri: "Chocolate Charm",
+        cmimi: "$28",
+        pershkrimi: "Rich Dark Chocolate · Dewy Sculpt",
+        fotografia: "Images/Face/Bronzer/ChocolateCharm.png.jpg"
+    },
+    {
+        id: 97,
+        emri: "Cream Bisque",
+        cmimi: "$28",
+        pershkrimi: "Warm Bronze Bisque · Second-Skin Glow",
+        fotografia: "Images/Face/Bronzer/creamBisque.png.jpg"
+    },
+    {
+        id: 98,
+        emri: "Dust Brown",
+        cmimi: "$28",
+        pershkrimi: "Soft Neutral Taupe · Natural Contour",
+        fotografia: "Images/Face/Bronzer/DustBrown.png.jpg"
+    },
+    {
+        id: 99,
+        emri: "Toned Up",
+        cmimi: "$28",
+        pershkrimi: "Medium Warm Bronze · Luminous Finish",
+        fotografia: "Images/Face/Bronzer/TonedUp.png.jpg"
+    },
+    // --- Highlighter ---
+    {
+        id: 100,
+        emri: "Golden Glow",
+        cmimi: "$25",
+        pershkrimi: "Warm Champagne Gold · Luminous Sheen",
+        fotografia: "Images/Face/Highliter/GoldenGlow.png"
+    },
+    {
+        id: 101,
+        emri: "Rosé Glow",
+        cmimi: "$25",
+        pershkrimi: "Soft Rose Gold · Pearlescent Radiance",
+        fotografia: "Images/Face/Highliter/RoséGlow.jpg"
+    },
+    {
+        id: 102,
+        emri: "Silver Frost",
+        cmimi: "$25",
+        pershkrimi: "Icy Silver Pearl · Wet-Look Glow",
+        fotografia: "Images/Face/Highliter/SilverFrost.jpg"
+    },
 ];
 
 
