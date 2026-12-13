@@ -786,6 +786,28 @@ let produktet = [
         pershkrimi: "Foundation combiend by Bronzer & Highlighter",
         fotografia: "Images/Kits/GoldenhourTrio2.jpg"
     },
+    //----------------------------Tools------------------------------
+    {
+        id: 110,
+        emri: "Touch Brushes",
+        cmimi: "$58",
+        pershkrimi: "Ultra-soft bristles for an effortless, airbrushed finish",
+        fotografia: "Images/Kits/Brushes3.jpg"
+    },
+    {
+        id: 111,
+        emri: "Eye & Brow Tool",
+        cmimi: "$45",
+        pershkrimi: "Designed for ultimate precision—shape, sculpt, and blend with ease",
+        fotografia: "Images/Kits/Eye & Brow Tool.jpg"
+    },
+    {
+        id: 112,
+        emri: "Sponges & Puffs",
+        cmimi: "$30",
+        pershkrimi: "Ultra-plush sponges and puffs for effortless, airbrushed blending",
+        fotografia: "Images/Kits/Sponges & Puffs.jpg",
+    },
 ];
 
 
