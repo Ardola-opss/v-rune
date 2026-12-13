@@ -259,7 +259,7 @@ let produktet = [
     },
     {
         id: 27,
-        emri: "Plum Berr",
+        emri: "Plum Berry",
         cmimi: "$23",
         pershkrimi: "Deep Berry Plum · Rich Matte ",
         fotografia: "Images/Lips/Lipliner/PlumBerry.png"
